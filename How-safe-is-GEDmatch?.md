@@ -4,4 +4,4 @@ Arguably one of the highest profile cases included the use of the GEDmatch datab
 
 DNA profiles contain extremely personal data, and although catching criminals is important, some people are wondering, is it safe to upload DNA to sites like GEDmatch? What is the site policy for uploading your raw data to GEDmatch? Is it safe to use sites like GEDmatch, Genomelink, or WeGene? In this blog post, we will explore privacy concerns and the options available to keep your DNA data protected if you use GEDmatch. 
 
-[https://blog.genomelink.io/posts/how-safe-is-gedmatch ](Click the link to learn more ).
+Click the link to learn more: [https://blog.genomelink.io/posts/how-safe-is-gedmatch](https://blog.genomelink.io/posts/how-safe-is-gedmatch)
